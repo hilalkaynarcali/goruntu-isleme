@@ -1,5 +1,5 @@
 # goruntu-isleme
-Bu repository, Görüntü İşleme dersi kapsamında gerçekleştirilen 40 ödevi içermektedir. Çalışmalar Python ve Google Colab kullanılarak hazırlanmıştır. CUDA destekli işlemlerde GPU kullanılmıştır.
+Bu repository, Görüntü İşleme dersi kapsamında gerçekleştirilen ödevleri içermektedir. Çalışmalar Python ve Google Colab kullanılarak hazırlanmıştır. CUDA destekli işlemlerde GPU kullanılmıştır.
 
 # Ödev Konuları
 
